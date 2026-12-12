@@ -1445,6 +1445,11 @@
     "CUP_V_B_GER_Carrier_Vest_2",
     "CUP_V_B_GER_Carrier_vest_3",
 
+    "CUP_V_B_GER_Armatus_Fleck",
+    "CUP_V_B_GER_Armatus_BB_Fleck",
+    "CUP_V_B_GER_Armatus_Trop",
+    "CUP_V_B_GER_Armatus_BB_Trop",
+
     //Utility 
 
     "CUP_V_B_pilotvest",
@@ -1455,6 +1460,9 @@
     "V_Safety_yellow_F",
 
     "V_RebreatherB",
+
+    "CUP_V_B_Armatus_Black",
+    "CUP_V_B_Armatus_BB_Black",
 
     // ------------------------------------------------------------------
     // ------------------------------------------------------------------
