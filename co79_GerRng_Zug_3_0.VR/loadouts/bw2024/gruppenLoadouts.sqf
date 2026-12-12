@@ -136,7 +136,7 @@ GR_LimaRollen = [
 GR_RomeoRollen = [
 	["Romeo Standard","Romeo"],
 	["Romeo Gruppenführer","Romeo_GF"],
-	["Romeo Späh Gruppenführer","Romeo_R_TF"],
+	["Romeo Späh Gruppenführer","Romeo_R_GF"],
 	["Romeo Späh","Romeo_R"],
 	["Romeo Späh Leichter Sanitäter","Romeo_R_LSan"]
 ];
@@ -166,11 +166,10 @@ GR_AlleRollen = [
 	["Sanitäter vom Dienst","Mike_SvD"],
 	["Techniker","Mike_Tech"],
 	["Romeo Standard","Romeo"],
-	["Romeo Pilot","Romeo_Pilot"],
-	["Romeo Späh DM","Romeo_R_DM"],
-	["Romeo Späh Grenadier","Romeo_R_Gren"],
-	["Romeo Späh Truppführer","Romeo_R_TF"],
-	["Romeo Truppführer","Romeo_TF"],
+	["Romeo Gruppenführer","Romeo_GF"],
+	["Romeo Späh Gruppenführer","Romeo_R_GF"],
+	["Romeo Späh","Romeo_R"],
+	["Romeo Späh Leichter Sanitäter","Romeo_R_LSan"],
 	["Sanitäter","Sanitaeter"],
 	["Sanitäter WaGru","Sanitaeter_WaGru"],
 	["Schütze","Schuetze"],

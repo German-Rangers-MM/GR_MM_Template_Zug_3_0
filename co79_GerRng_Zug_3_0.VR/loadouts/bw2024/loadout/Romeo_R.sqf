@@ -1,11 +1,11 @@
 //------------------------------------------------------------------
 //------------------------------------------------------------------
 //
-//	Romeo_R_Gren
+//	Romeo_R
 //
 //------------------------------------------------------------------
 //------------------------------------------------------------------
-player setVariable ["GR_unitLoadout","Romeo_TF"];
+player setVariable ["GR_unitLoadout","Romeo_R"];
 
 //	https://community.bistudio.com/wiki/Unit_Loadout_Array
 player setUnitLoadout [

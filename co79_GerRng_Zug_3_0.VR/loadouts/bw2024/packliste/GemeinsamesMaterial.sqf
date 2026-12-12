@@ -299,6 +299,11 @@
     "CUP_V_B_GER_Carrier_Vest_2",
     "CUP_V_B_GER_Carrier_vest_3",
 
+    "CUP_V_B_GER_Armatus_Fleck",
+    "CUP_V_B_GER_Armatus_BB_Fleck",
+    "CUP_V_B_GER_Armatus_Trop",
+    "CUP_V_B_GER_Armatus_BB_Trop",
+
     // ------------------------------------------------------------------
     // ------------------------------------------------------------------
     // backpacks
