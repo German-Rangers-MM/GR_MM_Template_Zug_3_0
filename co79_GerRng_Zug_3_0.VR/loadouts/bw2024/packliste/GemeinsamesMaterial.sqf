@@ -671,8 +671,8 @@
     "cigs_black_devil_cigpack",
     "cigs_pops_poppack",
 
-    "cigs_lighter",
-    "cigs_matches",
+    "cigs_lighter_zippo",
+    "cigs_matches_standard",
 
     //Breaching
 
